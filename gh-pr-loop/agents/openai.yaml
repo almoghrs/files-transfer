@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub PR Loop"
+  short_description: "Work every open PR review thread"
+  default_prompt: "Use $gh-pr-loop to work through every unresolved review thread on the current pull request."
